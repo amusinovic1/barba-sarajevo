@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BARBA, mediteranski restoran na Ćengić Vili u Sarajevu. Pogledajte jelovnik, vinsku kartu i pošaljite upit za stol.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#122a4a">
+  <title>BARBA · Mediteranski restoran Sarajevo</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a href="#sadrzaj" class="brand" aria-label="BARBA, početna"><img src="assets/logo.png" alt="" width="600" height="218"></a>
+      <nav class="header-nav" aria-label="Glavna navigacija">
+        <a href="#meni">Meni</a><a href="#ribarsko">Ribarsko veče</a><a href="#lokacija">Lokacija</a>
+      </nav>
+      <a class="button outline-light header-reserve" href="#rezervacija">Rezerviši stol</a>
+      <details class="mobile-nav">
+        <summary>Navigacija <span aria-hidden="true"></span></summary>
+        <nav aria-label="Navigacija na telefonu"><a href="#meni">Meni</a><a href="#ribarsko">Ribarsko veče</a><a href="#lokacija">Lokacija</a><a href="#rezervacija">Rezerviši stol</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">Mediteranski restoran · Ćengić Vila</p>
+          <h1 id="hero-title">More na stolu<br><em>u Sarajevu.</em></h1>
+          <p class="intro">Riblje plate za dijeljenje, hobotnica ispod sača i čaša žilavke. Nađemo se na Ćengić Vili.</p>
+          <div class="actions">
+            <a class="button yellow" href="#meni">Pogledaj meni</a>
+            <a class="button outline-light" href="#rezervacija">Rezerviši stol</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="assets/hero.webp" srcset="assets/hero-mobile.webp 365w, assets/hero.webp 486w" sizes="(max-width: 700px) 66vw, 37vw" width="486" height="640" alt="Riblja plata s kozicama, školjkama, lignjama i grilovanom ribom" fetchpriority="high">
+          <figcaption>Riblja plata za dijeljenje</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="service-strip">
+      <div class="shell strip-inner">
+        <a href="#lokacija"><strong>Ćengić Vila</strong><span>Dr. Fetaha Bećirbegovića 37A</span></a>
+        <a href="#lokacija"><strong>Radno vrijeme</strong><span>Pon–pet od 08:00 · Sub–ned od 13:00</span></a>
+        <a href="tel:+38762650450"><strong>062 650 450</strong><span>Pozovi restoran</span></a>
+      </div>
+    </div>
+
+    <section class="shell section menu" id="meni" aria-labelledby="menu-title">
+      <div class="section-top">
+        <div><p class="eyebrow">Iz jelovnika</p><h2 id="menu-title">Šta ćemo jesti?</h2></div>
+        <a class="button" href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf">Cijeli jelovnik (PDF)</a>
+      </div>
+      <nav class="menu-sections" id="menu-sections" aria-label="Dijelovi jelovnika">
+        <a href="#iz-mora" id="tab-mora">Iz mora</a><a href="#rostilj" id="tab-rostilj">S roštilja</a><a href="#lagano" id="tab-lagano">Za laganiji zalogaj</a>
+      </nav>
+      <div class="menu-panel" id="iz-mora" aria-labelledby="tab-mora">
+        <article class="dish"><div class="dish-photo butter"><img src="assets/hero.webp" alt="Riblja plata BARBA" loading="lazy"></div><div class="dish-copy"><h3>Plata Jugo</h3><span class="price">70 KM</span><p>Riba, lignje i školjke uz dva priloga po izboru.</p></div></article>
+        <article class="dish"><div class="dish-photo rose"><img src="assets/octopus.webp" alt="Hobotnica s krompirom na bijelom tanjiru" loading="lazy"></div><div class="dish-copy"><h3>Barbin oktopod</h3><span class="price">20 KM</span><p>150 g hobotnice ispod sača s krompirom.</p></div></article>
+        <article class="dish"><div class="dish-photo mist"><img src="assets/prawns.webp" alt="Kozice na tanjiru" loading="lazy"></div><div class="dish-copy"><h3>Kozice na buzaru</h3><span class="price">35 KM</span><p>Uz bijeli luk, maslinovo ulje i bijelo vino.</p></div></article>
+      </div>
+      <div class="menu-panel" id="rostilj" aria-labelledby="tab-rostilj">
+        <article class="dish"><div class="dish-photo mist"><img src="assets/fish.webp" alt="Riba s roštilja i povrće" loading="lazy"></div><div class="dish-copy"><h3>Orada</h3><span class="price">75 KM/kg</span><p>Cijela riba s roštilja. Pitajte za dostupnost i težinu.</p></div></article>
+        <article class="dish"><div class="dish-photo butter"><img src="assets/meat.webp" alt="Jelo s roštilja iz BARBA jelovnika" loading="lazy"></div><div class="dish-copy"><h3>Ramstek</h3><span class="price">26 KM</span><p>Goveđi ramstek s roštilja.</p></div></article>
+        <article class="dish simple-dish"><div class="dish-copy"><h3>Još s roštilja</h3><p>Teleći i pileći ražnjići, tuna, losos i lignje. U jelovniku su i porcije od 100 g za kombinovanje.</p><a class="text-link" href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf#page=9">Riba i meso u jelovniku</a></div></article>
+      </div>
+      <div class="menu-panel" id="lagano" aria-labelledby="tab-lagano">
+        <article class="dish"><div class="dish-photo rose"><img src="assets/omelette.webp" alt="Omlet sa zelenom salatom" loading="lazy"></div><div class="dish-copy"><h3>Omlet</h3><p>Sa sirom, povrćem, pršutom ili kozicama. Doručak se služi do 12:00.</p><a class="text-link" href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf#page=4">Doručak u jelovniku</a></div></article>
+        <article class="dish"><div class="dish-photo butter"><img src="assets/salad.webp" alt="Salata sa svježim povrćem iz jelovnika" loading="lazy"></div><div class="dish-copy"><h3>Obrok salate</h3><p>Od hobotnice ili tune do salate s piletinom ili ramstekom.</p><a class="text-link" href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf#page=7">Salate u jelovniku</a></div></article>
+        <article class="dish simple-dish"><div class="dish-copy"><h3>Vege rižot</h3><span class="price">13 KM</span><p>Rižot s povrćem, uključujući tikvice i papriku.</p><a class="text-link" href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf#page=8">Paste i rižoti u jelovniku</a></div></article>
+      </div>
+      <div class="menu-links"><a href="https://barba.ba/wp-content/uploads/2026/07/final2026-summer_web.pdf#page=16">Vinska karta</a><a href="https://korpa.ba/partner/restoran-barba">Naruči preko Korpe</a></div>
+    </section>
+
+    <section class="evening" id="ribarsko" aria-labelledby="evening-title">
+      <div class="shell evening-layout">
+        <img src="assets/restaurant.webp" alt="Unutrašnjost restorana BARBA s postavljenim stolovima i toplim osvjetljenjem" width="1070" height="711" loading="lazy">
+        <div class="evening-copy">
+          <p class="eyebrow">U restoranu</p>
+          <h2 id="evening-title">Ribarsko veče</h2>
+          <p>Riblja trpeza i muzika uživo. Za sljedeći termin pogledajte objave restorana ili pitajte telefonom.</p>
+          <div class="actions"><a class="button outline-light" href="https://www.instagram.com/barba.sarajevo/">Objave na Instagramu</a><a class="text-link" href="tel:+38762650450">Pitaj za termin</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell reservation" id="rezervacija" aria-labelledby="reserve-title">
+      <div class="reservation-intro">
+        <p class="eyebrow">Rezervacija</p>
+        <h2 id="reserve-title">Stol u BARBI.</h2>
+        <p>Za termin danas pozovite restoran. Za drugi datum pripremite e-mail upit. Stol je rezervisan kad vam restoran potvrdi termin.</p>
+        <div class="actions"><a class="button" href="tel:+38762650450">Pozovi 062 650 450</a><a class="text-link" href="mailto:info@barba.ba">info@barba.ba</a></div>
+      </div>
+      <div class="reservation-card" id="reservation-card" hidden>
+        <form id="reserve-form">
+          <h3>Upit za stol</h3>
+          <div class="form-fields">
+            <label>Datum <input id="reserve-date" type="date" required></label>
+            <label>Vrijeme <input id="reserve-time" type="time" step="900" aria-describedby="time-note" required></label>
+            <p class="field-help span" id="time-note" aria-live="polite">Pon–pet 08:00–23:30 · Sub–ned 13:00–23:30</p>
+            <label>Broj osoba <input id="reserve-guests" type="number" inputmode="numeric" min="1" step="1" required></label>
+            <label>Kontakt telefon <input id="reserve-phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="28" placeholder="Npr. 061 123 456" required></label>
+            <label class="span">Ime <input id="reserve-name" type="text" autocomplete="name" maxlength="80" required></label>
+            <label class="span">Napomena <span>(opcionalno)</span><textarea id="reserve-note" rows="2" maxlength="240" placeholder="Npr. dječija stolica"></textarea></label>
+          </div>
+          <button class="button solid" type="submit">Pripremi e-mail</button>
+        </form>
+        <div class="draft" id="reserve-draft" hidden>
+          <h3 tabindex="-1">Nacrt rezervacije</h3>
+          <pre id="draft-body"></pre>
+          <div class="actions"><a class="button solid" id="draft-email" href="mailto:info@barba.ba">Otvori e-mail</a><button class="button" id="draft-copy" type="button">Kopiraj tekst</button><button class="text-link" id="draft-edit" type="button">Uredi</button></div>
+          <p class="message" id="draft-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="location" id="lokacija" aria-labelledby="location-title">
+      <div class="shell location-layout">
+        <div><p class="eyebrow">Lokacija</p><h2 id="location-title">Na Ćengić Vili.</h2><address>Dr. Fetaha Bećirbegovića 37A<br>Ćengić Vila, Sarajevo</address></div>
+        <div class="location-actions">
+          <dl class="hours"><div><dt>Ponedjeljak–petak</dt><dd>08:00–23:30</dd></div><div><dt>Subota–nedjelja</dt><dd>13:00–23:30</dd></div></dl>
+          <a class="button solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.8518027%2C18.368387">Upute do restorana</a>
+        </div>
+        <details class="map" id="map"><summary>Prikaži mapu</summary><div id="map-canvas"></div><a class="text-link" href="https://www.openstreetmap.org/?mlat=43.8518027&amp;mlon=18.368387#map=17/43.8518027/18.368387">Otvori u OpenStreetMapu</a></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-top"><a href="#sadrzaj" class="brand" aria-label="BARBA, na vrh"><img src="assets/logo.png" alt="" width="600" height="218" loading="lazy"></a><nav aria-label="Društvene mreže i izvor"><a href="https://www.facebook.com/barba.sarajevo">Facebook</a><a href="https://www.instagram.com/barba.sarajevo/">Instagram</a><a href="https://barba.ba/">Službena stranica</a></nav></div>
+    <p class="shell footer-note">Dizajn koncepta · Taktmera. Fotografije iz službene galerije i jelovnika restorana.</p>
+  </footer>
+</body>
+</html>
